@@ -2,9 +2,9 @@
 # Software engineering, 2024/2025 academic year
 ### University of Zagreb
 ### Faculty of Electrical Engineering and Computing
-## Gym recommender
+## Gym Finder
 **Team: <TGSE.2>**
 **Mentor: Vlado Sruk**
 
-Welcome to the gymrecommender wiki!
+Welcome to the Gym Finder wiki!
 
