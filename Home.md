@@ -8,3 +8,15 @@
 
 Welcome to the Gym Finder wiki!
 
+## App Deployment
+
+# How to access Gym Finder?
+1. step
+2. step
+3. step
+
+## Current version of app: info
+
+## Links for access: 
+
+
