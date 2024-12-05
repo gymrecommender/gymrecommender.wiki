@@ -29,5 +29,7 @@ In order to log out (only for authenticated users) it is necessary to press the 
 
 ## Map  
 Google map integration is implemented with the default location in Sydney to showcase that retrieving the current location of the user works correctly.
+
 In order to retrieve the current location, the blue button next to the search bar should be pressed, which will immediately show the retrieved position on the Google Map with a respective marker
+
 Unfortunately, there is an issue between the ability to move freely around the map and focus on the retrieved location that we have not yet managed to resolve, and for now we opted for the focus functionality in order to unambiguously demonstrate the implemented functionality
