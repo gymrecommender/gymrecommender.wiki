@@ -22,13 +22,22 @@ Each account type has its own designated page for logging in and signing up. The
 /signup   
 
 Clicking on the rightmost button in the header (if the user is not authenticated) will redirect the user to the default login page. As the majority of the users will be regular users, the default login page is the login page for the accounts of the type "user"
+
+![image](https://github.com/user-attachments/assets/ea45e59b-ab87-4f46-93b7-1225c1527e85)
+
 From that page, it is possible to navigate to the login page of all the other account types or the signing-up page for accounts of the type "user".
 
-It is not possible to create an account of type 'admin' or 'gym' via a regular sign-up for security reasons. Only admin accounts can create accounts of type 'gym' and 'admin'. Those accounts still require an interaction with a confirmation email in the same way as it happens for user accounts upon signing up
+![image](https://github.com/user-attachments/assets/179820ae-edcc-4d9a-99c7-a0b906036d26)
+
+
+For security reasons, it is not possible to create an account of type 'admin' or 'gym' via a regular sign-up. Only admin accounts can create accounts of type 'gym' and 'admin'. Those accounts still require interaction with a confirmation email in the same way as it happens for user accounts upon signing up
 
 Each sign-up and log-in form has a validation of the fields implemented, denoting the required fields and showing the corresponding errors (if any) above the respective fields or in the toaster.
 
 Initially, there are no dummy accounts of the type user in the system, which means that it is necessary to sign up in order to get access to the account functionalities of the respective account types. It is important to sign up with an email that you currently have access to as an email verification message is sent to that email, and logging in with the newly created account of any type is not possible without successfully verifying the email
+
+![image](https://github.com/user-attachments/assets/8f178214-5a26-4b60-bc6b-4eb92043f263)
+
 
 After successful submission of the sign-up form, each user is redirected to the login page for the accounts of type "user". For other account types, as they can be created only by the accounts of type "admin" no redirection or logging out from the admin account-creator is happening
 
@@ -42,6 +51,7 @@ In order to log out (only for authenticated users) it is necessary to press the 
 ## Account management
 
 Each account has a designated page for the management of the account. Navigating to the page is possible via typing the corresponding URL directly in the search bar or via pressing the account button in the menu
+
 ![image](https://github.com/user-attachments/assets/7dcdf7eb-2367-40e3-983c-a0fb7eeb0e12)
 
 ### Editing information
@@ -49,6 +59,7 @@ Each account has a designated page for the management of the account. Navigating
 On the account management page, it is possible to view information about the current account and request changing fields "First Name" and "Last Name". It is not possible to change the user's username or user's email address despite the fact that both of the fields are present in the form - the inputs are disabled and upon form submission, these input fields are ignored
 
 After the user of the account is done with changes, the "Save" button must be pressed in order to save the new information to the database. The result of the operation (either a success or an error message) will be shown to the user via a toaster
+
 ![image](https://github.com/user-attachments/assets/47fb42a1-b870-4e63-b3f6-4910e0cc78f7)
 
 ### Changing password
@@ -57,13 +68,27 @@ Each user of each account can change his/her password upon request. To do so, th
 ![image](https://github.com/user-attachments/assets/4ecac5d1-351c-4b86-9592-33f3db6be61c)
 
 In the modal window, the user of the account has to type in the current password in the topmost field for security reasons and type in the new password twice. The new password in both fields must match in order for the form to be successfully submitted.
+
 ![image](https://github.com/user-attachments/assets/9f21dce4-9a04-4ec6-9d65-093523aa0ae4)
 
 Upon successful submission of the form, both passwords are sent to the backend where additional checks are performed. If the provided current password is not correct or the new password matches the current one, a corresponding error will be shown to the user via toaster
+
 ![image](https://github.com/user-attachments/assets/b9816578-2cb3-44a6-ba82-4015e32d6441)
 ![image](https://github.com/user-attachments/assets/e7740359-7474-4af0-8a99-b38f58f9c575)
 
 If all the checks are successfully passed, the password is changed both in the Firebase and in the local database and the user of the account is logged out and has to log in using the new password
+
+### Deletion of the account
+Each account's user can request the deletion of the account. The corresponding button "Delete account" should be pressed, which will result in the confirmation window appearing. In order to proceed, it is necessary to enter the current password correctly
+
+![image](https://github.com/user-attachments/assets/1248ce8d-b066-48e1-a95a-bcb52afaa528)
+
+If the provided password is not correct, the deletion procedure will be aborted and the user will be notified via toaster
+
+![image](https://github.com/user-attachments/assets/5b114a16-7f72-41b8-9de8-baab516c49ab)
+
+If the provided password was the correct one, the account is deleted both from Firebase and the local database without an opportunity to revert this action and restore the account. After the deletion is successfully completed, the email of the deleted account can be used again to get registered in the system to create an account of any type available
+
 
 
 ## Map  
