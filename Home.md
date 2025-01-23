@@ -233,6 +233,24 @@ Each gym can be removed from the bookmarked by clicking on the "Remove bookmark"
 
 The bookmarks are tied directly to the notifications. If some information (membership prices, phone number, name, working hours, address, etc) regarding the bookmarked gym has been changed, each user that has this gym as bookmarked will receive a corresponding generic notification like "Some information about gym X has been changed"
 
+### Notifications
+Notifications can be accessed by clicking on the bell button in the header
+
+![image](https://github.com/user-attachments/assets/dc1b6b99-3a93-40a4-99ae-e10ef01d7c94)
+
+Notifications can be opened on any page. It is a small hovering area next to the button that shows all the notifications available for the user, both read and unread.
+
+![image](https://github.com/user-attachments/assets/a18bebe5-7e78-4a75-94a0-2b165e0f5039)
+
+If the user has unread notifications, a corresponding number will be shown next to the bell icon
+
+![image](https://github.com/user-attachments/assets/36b04b58-3945-4d5c-89ba-9b0e0652039c)
+
+Upon clicking on the bell, the user sees the notifications and all the unread notifications are marked as read
+
+![image](https://github.com/user-attachments/assets/44dc6cd2-f578-4131-ada9-b55166c0e076)
+
+
 ### Links for access: 
 
 https://gymrecommender.onrender.com/
