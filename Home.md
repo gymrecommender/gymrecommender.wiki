@@ -342,6 +342,38 @@ The pending requests are always shown on top. It is also possible to withdraw th
 ![image](https://github.com/user-attachments/assets/0113191a-fd22-4266-96c9-503ac288b563)
 ![image](https://github.com/user-attachments/assets/4302cd79-b943-4dcc-8563-94d60c7e91ac)
 
+## Managing gym
+The list of the gyms that are currently under the management of the gym account is present on the gyms page
+
+![image](https://github.com/user-attachments/assets/7a923c76-449b-434b-9aa8-714234f3e3d4)
+![image](https://github.com/user-attachments/assets/56ba7483-c454-493c-b2be-27ba9c917741)
+
+Each gym is represented as a card, and two types of actions are available for the managed gyms: editing and detachment
+
+In order to edit information about the gym, it is necessary to press the "Edit" button, which will trigger a modal window with the form opening
+
+![image](https://github.com/user-attachments/assets/9fdc5860-4160-4cdd-ab5a-e42e4701df73)
+![image](https://github.com/user-attachments/assets/0f5902e2-6c8f-422f-a9ca-9442bc8fd7bf)
+
+The user needs to change the desired fields and press the "Save" button in order to store the values in the database. The success status of the storage attempt will be shown to the user via a toaster message and upon success information in the card will be updated
+
+![image](https://github.com/user-attachments/assets/0ac25531-c203-4544-89f4-90843c524106)
+![image](https://github.com/user-attachments/assets/4a081b85-c24c-4f6e-938b-c980ea31c70a)
+![image](https://github.com/user-attachments/assets/53c9633a-2007-4b8f-b4d6-14e5be859fcc)
+
+If the modal window is closed without pressing the "Save" button, all the unsaved changes will be discarded
+
+![image](https://github.com/user-attachments/assets/953be60d-a99d-4a49-b730-4f719848e854)
+![image](https://github.com/user-attachments/assets/81c1e365-da24-42f1-95af-f3adf5b2cd9f)
+![image](https://github.com/user-attachments/assets/ed06c9b3-43dd-417f-bc44-130d03caf906)
+
+The working hours will be shown for all the days regardless of the presence or the absence of the information for the day. If the gym is closed on a specific weekday, both of the fields will be empty. In the same way, it is possible to mark the weekday as a non-working one: both of the time fields for the corresponding weekday must be emptied in the form
+
+![image](https://github.com/user-attachments/assets/6ac58c5d-61a2-43c2-a5b1-d0f83e8f53ff)
+![image](https://github.com/user-attachments/assets/f046285c-29e8-4155-8316-58c55b3ff60c)
+![image](https://github.com/user-attachments/assets/2f2000ff-538e-4fe8-99b8-4f164d675d0b)
+![image](https://github.com/user-attachments/assets/94518328-8050-4b5b-beee-433af84d0671)
+![image](https://github.com/user-attachments/assets/fe1fbc5a-6d1d-422b-a919-295ede1466bc)
 
 
 ### Links for access: 
