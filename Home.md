@@ -316,12 +316,20 @@ To request the ownership request, the user should click on one of the purple mar
 
 ![image](https://github.com/user-attachments/assets/07be33bb-ce3c-42a4-a81a-1ad0fed70b8e)
 
-Clicking on the button will trigger the process of sending the ownership request, the success status of the request will be shown via a toaster message and upon success the marker will be coloured green, the button will be substituted with the text "You have requested the ownership" and a card with the gym will be added to the left-side area of pending requests
+Clicking on the button will trigger the process of sending the ownership request, and upon success the marker will be coloured green, the button will be substituted with the text "You have requested the ownership" and a card with the gym will be added to the left-side area of pending requests
 
 ![image](https://github.com/user-attachments/assets/1e6995ab-22ac-472a-85c1-821879acbf1b)
 ![image](https://github.com/user-attachments/assets/9f3eff37-3fea-4a8d-98df-bd0fc9dbb4b4)
 
+The pending request can be resolved in two ways  
+* an admin account accepts or rejects the response  
+* The pending request is withdrawn by the gym account that submitted it
 
+In order to withdraw the request on the aforementioned page, the user should click on the cross icon of the respective gym. A pop-up window will appear that will ask the user to confirm his/her action.  
+If the user presses "Cancel", the ownership request remains unaffected. If the user presses "Yes", the ownership request removal is initiated, the success status message is shown to the user via toaster and upon success the marker of the gym on the map will become purple, the "Request ownership" button will be available in the hovering window and the card will be removed from the left-hand side area
+
+![image](https://github.com/user-attachments/assets/9adfcf04-0151-4f16-8b7b-b5d100f4b75e)
+![image](https://github.com/user-attachments/assets/fdcb997a-291e-49ca-baa2-37a8632dc0a6)
 
 
 
