@@ -182,10 +182,20 @@ In the top part of the corresponding pop-up, the user should press the star sign
 ![image](https://github.com/user-attachments/assets/7896efe7-9c77-400e-88c0-c61ef8ff9f22)
 ![image](https://github.com/user-attachments/assets/55c74e7a-ef31-4dc0-acf2-63d1fc6f3cf7)
 
-The user will be able to leave both the congestion and regular rating in the same place by providing the integer rating (a number from 1 to 5) as a regular rating for the gym and selecting two options for the crowdedness and average waiting time at the gym that are the most aligned with the actual experience of the user
+The user will be able to leave both the congestion and regular rating in the same place by providing the integer rating (a number from 1 to 5) as a regular rating for the gym and selecting two options for the crowdedness and average waiting time at the gym that is the most aligned with the actual experience of the user. It is mandatory for the user to also specify the time of the visit
 
 ![image](https://github.com/user-attachments/assets/ef05364c-ea8d-4c78-bd83-4d0b256a82a2)
 ![image](https://github.com/user-attachments/assets/37f9ae60-02fd-45cd-ae4a-707ca8abbd8e)
+
+After the user is done rating the gym, an Apply button must be pressed in order for the rating to be submitted. The success or failure of the submission will be marked via a respective message in the toaster
+
+![image](https://github.com/user-attachments/assets/51a71684-d58f-48b9-bb5a-ad491f6445ea)
+
+For the gyms that has already been rated by the user, a corresponding rating will be shown instead of the empty star and the user will not be able to rate the gym one more time or to edit the already submitted rating
+
+![image](https://github.com/user-attachments/assets/61ea5f9e-6ee3-42e1-8b63-2c0c27e8b009)
+
+Both external (retrieved from Google API) and internal ratings are equally important and are taken into consideration when calculating recommendations. Congestion ratings exist only within our app and they are one of the criteria for calculating the recommendations as well
 
 
 
