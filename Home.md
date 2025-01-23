@@ -331,6 +331,16 @@ If the user presses "Cancel", the ownership request remains unaffected. If the u
 ![image](https://github.com/user-attachments/assets/9adfcf04-0151-4f16-8b7b-b5d100f4b75e)
 ![image](https://github.com/user-attachments/assets/fdcb997a-291e-49ca-baa2-37a8632dc0a6)
 
+It is also possible to see a list of all requests, both pending and accepted/rejected. To do so the user should navigate to the page "Gyms" and click on the "Requests" button. This will open a modal window with the list of all requests submitted by the user. The cancelled requests are not shown in this list as they are removed from the database completely
+
+![image](https://github.com/user-attachments/assets/392f81aa-eef4-49de-9ace-48a4dc775d3f)
+![image](https://github.com/user-attachments/assets/54419932-eb00-450e-943b-3df4f44df3b8)
+
+The pending requests are always shown on top. It is also possible to withdraw the pending requests by clicking on the "Cancel the ownership request" button next to the corresponding request. The withdrawal process is exactly the same as described a couple of paragraphs above
+
+![image](https://github.com/user-attachments/assets/4442d0b4-5beb-4b82-a83d-f46ec258a718)
+![image](https://github.com/user-attachments/assets/0113191a-fd22-4266-96c9-503ac288b563)
+![image](https://github.com/user-attachments/assets/4302cd79-b943-4dcc-8563-94d60c7e91ac)
 
 
 
