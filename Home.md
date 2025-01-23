@@ -288,6 +288,41 @@ Upon clicking on the request, all the recommendations calculated in this request
 ![image](https://github.com/user-attachments/assets/b95c6628-890d-4a70-8968-a59a22d8d1e6)
 ![image](https://github.com/user-attachments/assets/9fe67d9d-ac34-4d5d-b7a7-6f7badd8a075)
 
+## Gym accounts
+
+The unique functionalities of gym accounts are requesting ownerships of the gyms and managing gyms
+
+![image](https://github.com/user-attachments/assets/e85924ce-4812-4882-bc02-026b1850de25)
+
+### Requesting gym's ownership
+
+Only gym accounts have permission to edit gym-related information including adding membership prices. But in order to do so, the gym must be in the ownership of a gym account, and this gym account will be the only account that can update this gym's information.  
+The ownership requests are approved or rejected by gym accounts
+
+In order to request management of a gym account, the gym account user should go to the gym page and press the "Add" button
+
+![image](https://github.com/user-attachments/assets/2e787a81-82e6-484e-916d-d2b1dee34bb2)
+
+The following page will be open. On the left-hand side, there is an area of pending ownership requests submitted by the gym account. On the right-hand side, there is a "Get your current location" button and a map
+
+![image](https://github.com/user-attachments/assets/36ff17e9-d32e-4c22-acc4-a7565267b5dc)
+
+Selecting the location on the map will trigger the retrieval of the gyms for the city the selected location belongs to from the database or from the Google API if no gyms are found. It is enough to click anywhere within the city in order to retrieve all the gyms for that city  
+The green markers represent the gyms the current account has pending ownership requests for, the purple ones are all the gyms for which the gym can submit ownership requests, and the red ones are all the gyms that are already owned.
+
+![image](https://github.com/user-attachments/assets/b49e50cc-0419-4381-b229-7b4838391d4d)
+
+To request the ownership request, the user should click on one of the purple markers. This will trigger a hovering window with a "Request ownership" button in the top part of the window appearing over the selected marker
+
+![image](https://github.com/user-attachments/assets/07be33bb-ce3c-42a4-a81a-1ad0fed70b8e)
+
+Clicking on the button will trigger the process of sending the ownership request, the success status of the request will be shown via a toaster message and upon success the marker will be coloured green, the button will be substituted with the text "You have requested the ownership" and a card with the gym will be added to the left-side area of pending requests
+
+![image](https://github.com/user-attachments/assets/1e6995ab-22ac-472a-85c1-821879acbf1b)
+![image](https://github.com/user-attachments/assets/9f3eff37-3fea-4a8d-98df-bd0fc9dbb4b4)
+
+
+
 
 
 
