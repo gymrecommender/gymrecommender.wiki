@@ -231,10 +231,7 @@ Each gym can be removed from the bookmarked by clicking on the "Remove bookmark"
 !![image](https://github.com/user-attachments/assets/07c49c33-2172-4c16-abbb-067d530e6ab1)
 ![image](https://github.com/user-attachments/assets/adbbffc1-12cf-42e0-84b8-79f020a91e7c)
 
-
-
-
-
+The bookmarks are tied directly to the notifications. If some information (membership prices, phone number, name, working hours, address, etc) regarding the bookmarked gym has been changed, each user that has this gym as bookmarked will receive a corresponding generic notification like "Some information about gym X has been changed"
 
 ### Links for access: 
 
