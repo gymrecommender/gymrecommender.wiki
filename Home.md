@@ -148,6 +148,20 @@ The cards of the gyms to the left contain the calculated ratings for each of the
 
 ![image](https://github.com/user-attachments/assets/a57c8da4-3bad-4170-aab5-9d2096c745a9)
 
+After each successful request submission, each user is prohibited from making recommendation requests for two minutes regardless of the authentication status, and the corresponding countdown is shown at the place of the "Apply" button.
+
+![image](https://github.com/user-attachments/assets/c69fa686-acf8-402f-adff-8c23d4ad9328)
+
+## Non-authorized users and authorized users of the 'gym' and 'admin' account types
+
+The results of the request are shown on the main page. Upon reloading the page, the standard main page is shown and it is no longer possible to access the calculated recommendations
+
+## Authorized users of the "user" account type
+
+The request with all the preferences is stored in the database alongside the recommendations and it is possible to review these requests and recommendations later on the history page
+
+
+
 
 ### Links for access: 
 
