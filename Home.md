@@ -89,14 +89,36 @@ If the provided password is not correct, the deletion procedure will be aborted 
 
 If the provided password was the correct one, the account is deleted both from Firebase and the local database without an opportunity to revert this action and restore the account. After the deletion is successfully completed, the email of the deleted account can be used again to get registered in the system to create an account of any type available
 
+## Recommendations
 
+The main page of the application is devoted to the formation of gym recommendations and is available for both authenticated and non-authenticated users
 
-## Map  
-Google Maps integration is implemented with the default location in Sydney to show that retrieving the current location of the user works correctly.
+![image](https://github.com/user-attachments/assets/76a682dd-4701-4619-bdcc-fa1c71529726)
 
-In order to retrieve the current location, the blue button next to the search bar should be pressed, which will immediately show the retrieved position on the Google Map with a respective marker
+The first required step is selecting the location for which the gym recommendations should be formed. There are two ways to do so
+* pressing the "Get your current location" button that will automatically retrieve the current location of the user and mark it on the mark
+* directly clicking at the desired location on the map
 
-Unfortunately, there is an issue between the ability to move freely around the map and focus on the retrieved location that we have not yet managed to resolve, and for now we opted for the focus functionality in order to unambiguously demonstrate the implemented functionality
+![image](https://github.com/user-attachments/assets/c40a2cd7-6e4b-4d60-9284-3072e59c9b60)
+
+Selecting the location will enable interaction with the preferences of the request. Each user can customise the following parameters
+* **Price/time ratio**  
+During the calculation of the recommendations, this ratio will be used in order to adjust the weights and favour the gyms with the lower cost or the lower travelling time depending on the value of the parameter
+* **Membership length**  
+The selected membership length will be the main contributor to the price calculations. The possible values are "1 month", "6 months" and a "Year". If the "1-month" option is chosen, the recommendations are based on the monthly membership prices only and half-a-year and a-year membership prices are not taken into consideration at all
+* **Preferred departure time**  
+Each user can set the preferred departure time for which the travelling time will be calculated. It will allow the calculated travelling time to take into account the predicted traffic jams for the selected time.  
+If the time of the request is after the set departure time, the departure time is analyzed for the following day. If the departure time is after the request's time, the calculation is done for the day of the request.  
+By default, the preferred departure time is set to 17:00  
+* **Max membership price**
+The maximum membership price that the user is willing to consider. By default, the value is set to 1000. If not changed, the membership price does not have any limitations. Any other chosen value would mean that the gym with the price of the membership of the selected length (membership length preference) that exceeds the set maximum membership price will not be selected  
+* **Min overall rating**  
+Each user has the ability to take into consideration only gyms that have a certain minimal overall rating. By default, the value is 1, which means that all the available gyms are retrieved. If the value of this parameter is set to any other value, only the gyms that have overall rating of more or equal to that value will be selected  
+* **Min congestion rating**  
+Analogously for the congestion rating of each gym  
+
+![image](https://github.com/user-attachments/assets/4349fe6e-7a5f-4d7d-96e2-5b0ebade0514)
+
 
 ### Links for access: 
 
