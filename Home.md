@@ -148,6 +148,10 @@ The cards of the gyms to the left contain the calculated ratings for each of the
 
 ![image](https://github.com/user-attachments/assets/a57c8da4-3bad-4170-aab5-9d2096c745a9)
 
+It is also important to notice that there may be no recommendations to show for some parameters of the requests. For example, if there are no gyms that have congestion ratings set in the city of the selected location and the user chose any value other than 1 in the preferences for the congestion rating, no gyms in both main and secondary ratings will match the criteria of the request
+
+![image](https://github.com/user-attachments/assets/c8963ee2-6e9a-4c64-ac16-b7127f49eea2)
+
 After each successful request submission, each user is prohibited from making recommendation requests for two minutes regardless of the authentication status, and the corresponding countdown is shown at the place of the "Apply" button.
 
 ![image](https://github.com/user-attachments/assets/c69fa686-acf8-402f-adff-8c23d4ad9328)
@@ -249,6 +253,42 @@ If the user has unread notifications, a corresponding number will be shown next 
 Upon clicking on the bell, the user sees the notifications and all the unread notifications are marked as read
 
 ![image](https://github.com/user-attachments/assets/44dc6cd2-f578-4131-ada9-b55166c0e076)
+
+### Requests history
+The user has an opportunity to browse through all the past recommendation requests that were made by this account in the past. To do so, the user should navigate to the history page and the topmost section on that page will contain a list of past requests if any
+
+![image](https://github.com/user-attachments/assets/807168eb-1664-4a84-bd5e-0cbaba9abc4e)
+![image](https://github.com/user-attachments/assets/6b0d4531-dae2-49eb-beef-e109bf9c088b)
+
+Requests are sorted from the most recent ones to the older ones and contain information about requests provided in the preferences upon submission.  
+It is possible to assign a specific name to each of the requests. To do so the "Edit" button of the respective request should be pressed, which will trigger the appearance of the input field in the place of the name.
+
+![image](https://github.com/user-attachments/assets/b2efb4b5-3561-437e-b172-86f7f27bca9f)
+
+The user can type any name in the input, but the name must be unique for the requests of this specific user. This means the same user account can't have multiple requests with the same name  
+The user always has the option to cancel the changes by pressing the cancel button. In this case all unsaved changes will be discarded.
+
+![image](https://github.com/user-attachments/assets/03dc9388-32d7-49bd-b694-f372b032643c)
+![image](https://github.com/user-attachments/assets/939e07bf-99f7-42d8-915d-8b7e75ddb90e)
+![image](https://github.com/user-attachments/assets/a9870c3a-b801-4182-b9f0-b932cc625c82)
+
+If the user wants to store the new name, the "Save" button should be pressed. The success status of this action will be shown via a toaster message and upon success the name of the request will be updated
+
+![image](https://github.com/user-attachments/assets/326f7d47-d2c5-4aa5-bb2b-3379d20fd2bd)
+![image](https://github.com/user-attachments/assets/f2113268-d41d-47ad-8cba-6fdb179563aa)
+
+It is possible to search for the requests by their name in order to find the needed requests quicker. The search is case-insensitive
+
+![image](https://github.com/user-attachments/assets/c3e3565d-bfc2-4974-8c86-02ba4a6d82e4)
+![image](https://github.com/user-attachments/assets/322c8beb-d220-4cb1-a79a-094bd5dfeea3)
+![image](https://github.com/user-attachments/assets/4698e89b-c8b2-4cff-a3e4-2979ccb39490)
+
+Upon clicking on the request, all the recommendations calculated in this request will be shown in a separate tab
+
+![image](https://github.com/user-attachments/assets/b95c6628-890d-4a70-8968-a59a22d8d1e6)
+![image](https://github.com/user-attachments/assets/9fe67d9d-ac34-4d5d-b7a7-6f7badd8a075)
+
+
 
 
 ### Links for access: 
