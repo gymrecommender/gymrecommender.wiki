@@ -197,6 +197,42 @@ For the gyms that has already been rated by the user, a corresponding rating wil
 
 Both external (retrieved from Google API) and internal ratings are equally important and are taken into consideration when calculating recommendations. Congestion ratings exist only within our app and they are one of the criteria for calculating the recommendations as well
 
+## Bookmarks
+
+In order to bookmark the gym the user should go to the same page as for rating the gyms and perform all the same actions up until the moment when the marker is clicked on.  
+Next to the star icon that has already been mentioned, a bookmark icon is located. It is enough to press this icon in order to bookmark the gym
+
+![image](https://github.com/user-attachments/assets/dc302008-ddc1-4604-b22d-f61ac698b103)
+
+The success status of the bookmarking request will be shown to the user via a toaster message, and the gym will be shown as bookmarked
+
+![image](https://github.com/user-attachments/assets/91aaa321-d3dc-4df3-a4be-bc11cf3d08bf)
+
+In order to remove gyms from the bookmarked it is enough to press the corresponding icon
+
+![image](https://github.com/user-attachments/assets/95f69040-431c-4292-acd7-8b1ab694c0f3)
+
+The success status of removing the gym from bookmarked will be shown to the user via a toaster message, and the gym will be shown as not bookmarked
+
+![image](https://github.com/user-attachments/assets/cba16ff3-289b-4607-a0b6-853eb0fbb5bf)
+
+### List of bookmarks
+It is possible to see the list of all bookmarked gyms for the account. To do so the user should navigate to the history page and scroll down to the bottom section
+
+![image](https://github.com/user-attachments/assets/bbe5dd49-0c84-4b89-9740-dd132aa59c6b)
+![image](https://github.com/user-attachments/assets/818d666e-6c69-4ef2-a70a-cbab23208f5f)
+
+Basic information about each of the bookmarked gyms is present on each card. If not all bookmarked gyms are visible, the user has an opportunity to scroll to the left or to the right by pressing a respective arrow icon.
+
+![image](https://github.com/user-attachments/assets/3a340d4e-ae1a-4be6-b0da-ad5d8d6f6c7d)
+
+Each gym can be removed from the bookmarked by clicking on the "Remove bookmark" of the corresponding gym. The corresponding success status message will be shown via the toaster and upon success the gym will be removed from the carousel
+
+!![image](https://github.com/user-attachments/assets/07c49c33-2172-4c16-abbb-067d530e6ab1)
+![image](https://github.com/user-attachments/assets/adbbffc1-12cf-42e0-84b8-79f020a91e7c)
+
+
+
 
 
 
