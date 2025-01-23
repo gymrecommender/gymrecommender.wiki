@@ -113,11 +113,40 @@ By default, the preferred departure time is set to 17:00
 * **Max membership price**
 The maximum membership price that the user is willing to consider. By default, the value is set to 1000. If not changed, the membership price does not have any limitations. Any other chosen value would mean that the gym with the price of the membership of the selected length (membership length preference) that exceeds the set maximum membership price will not be selected  
 * **Min overall rating**  
-Each user has the ability to take into consideration only gyms that have a certain minimal overall rating. By default, the value is 1, which means that all the available gyms are retrieved. If the value of this parameter is set to any other value, only the gyms that have overall rating of more or equal to that value will be selected  
+Each user has the ability to take into consideration only gyms that have a certain minimal overall rating. By default, the value is 1, which means that all the available gyms are retrieved. If the value of this parameter is set to any other value, only the gyms that have an overall rating of more or equal to that value will be selected  
 * **Min congestion rating**  
 Analogously for the congestion rating of each gym  
 
 ![image](https://github.com/user-attachments/assets/4349fe6e-7a5f-4d7d-96e2-5b0ebade0514)
+
+In order to calculate the recommendations for the selected location based on the selected preferences, the user must press the "Apply" button.
+
+When the request for the recommendations is submitted, the app will retrieve the city and the country for the selected location and check in the local database whether there are gyms stored for that city and country. If not, they are automatically retrieved from the Google API for the selected city and stored in the database, after which the app proceeds to the calculation of the recommendations  
+The app assumes that the user uses public transport in order to get to the gym and there is no way to change this
+
+Two recommendation ratings will be provided to the user if possible - main and secondary.  
+The main recommendation rating will consist of the top 5 gyms that have values for all criteria set. The criteria are  
+* membership price  
+* travelling time  
+* overall rating  
+* congestion rating  
+
+If at least one of the aforementioned criteria is not set (there is no membership price set, for example), the gym is automatically excluded from the main rating and is considered for making the secondary one (top 3 gyms)
+
+It is important to notice that Google API does not provide any information regarding membership prices, which means that in case of not having any gyms stored in the database and if gym accounts have not set the prices for the gyms stored in the database, the main rating may not have any gyms in it.  
+The secondary rating is always available  
+
+After the recommendation rating is calculated, the result is shown to the user
+
+![image](https://github.com/user-attachments/assets/acf8ba53-e398-49c1-9f61-e41ca11bdf6f)
+
+The start location is shown as a marker of a blue colour. The main recommendations are shown in orange and the secondary recommendations are shown in blue. Clicking on each card on the left will highlight the corresponding marker on the map and vice versa. When clicking on the marker, the list of cards is scrolled to the one associated with this marker
+
+![image](https://github.com/user-attachments/assets/9d329096-8fa7-4784-99d7-032f7f2b1ddc)
+
+The cards of the gyms to the left contain the calculated ratings for each of the gyms, total price (membership + travelling price), travelling time, and the address of the gym. All of the ratings are calculated based on the selected preferences of the request
+
+![image](https://github.com/user-attachments/assets/a57c8da4-3bad-4170-aab5-9d2096c745a9)
 
 
 ### Links for access: 
