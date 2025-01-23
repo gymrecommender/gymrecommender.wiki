@@ -384,6 +384,40 @@ Pressing cancel will abort the detachment procedure. Pressing okay will attempt 
 
 ![image](https://github.com/user-attachments/assets/92a49ac9-bdf2-43fe-8fdc-458e26bd5fb9)
 
+## Admin accounts
+The unique functionalities related to the admin accounts are replying to ownership requests and creating other admin and gym accounts
+
+### Replying to ownership requests
+In order to get to the list of unanswered ownership requests, the user should go to the ownership requests page
+
+![image](https://github.com/user-attachments/assets/bce4e73d-5cc2-4177-a412-26b9140ac088)
+![image](https://github.com/user-attachments/assets/f8ee20db-4d3c-4919-8e2c-c388be4117af)
+
+The requests are grouped by the gyms and the number of unanswered requests is shown. In order to reply to the request, it is necessary to click on the respective accordion
+
+![image](https://github.com/user-attachments/assets/e1765bf7-f242-4379-8b38-161d47dd4748)
+
+The admin account does not have to make a decision regarding any gym right away. For example, the admin may want to get some point across by leaving a message for the specific request in order to communicate with the respective gym account owner.  
+In that case, the message field should be filled in for the respective request and the "Save" icon should be pressed.
+
+![image](https://github.com/user-attachments/assets/cd72441b-0e78-4f75-8931-d784a704f10b)
+
+If the admin account is ready to make the decision, it should be chosen in the respective selector field. The available options are "Approved" and "Rejected". Analogously, the save button should be pressed, and upon success, the request will disappear from the list of unanswered requests. If there are no more requests for the gym, the whole accordion is also removed from the page
+
+![image](https://github.com/user-attachments/assets/d8e8d74b-b357-4ba6-9953-0a80356a942e)
+![image](https://github.com/user-attachments/assets/9a1c2c94-e9f4-4ab0-a04b-fb1b77121b62)
+
+If there are more than two requests for the same gym, accepting one of them automatically rejects others regardless of the number of requests
+
+## Creating accounts
+On the same page, a create account button can be found. Clicking on it triggers a modal window with the form very similar to the user's sign-up form - the only difference is the selector field with the type of account
+
+![image](https://github.com/user-attachments/assets/a91afc92-5355-4167-b933-d34a59619c6a)
+![image](https://github.com/user-attachments/assets/d6ad7194-af70-4964-9859-2b88f9ca913d)
+
+The requirements for the fields are exactly the same as for the aforementioned signed-up form. Submitting the form creates an account of the selected type with the necessity for the confirmation link sent to the email to be clicked upon for the account to become active. From that moment onwards the admin account can't affect the account that it created
+
+
 ### Links for access: 
 
 https://gymrecommender.onrender.com/
