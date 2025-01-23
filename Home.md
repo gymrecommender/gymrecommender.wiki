@@ -240,7 +240,7 @@ Notifications can be accessed by clicking on the bell button in the header
 
 Notifications can be opened on any page. It is a small hovering area next to the button that shows all the notifications available for the user, both read and unread.
 
-![image](https://github.com/user-attachments/assets/a18bebe5-7e78-4a75-94a0-2b165e0f5039)
+![image](https://github.com/user-attachments/assets/3cf798ef-8294-435c-a19f-df25466a0a8e)
 
 If the user has unread notifications, a corresponding number will be shown next to the bell icon
 
