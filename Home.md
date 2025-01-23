@@ -19,29 +19,55 @@ Each account type has its own designated page for logging in and signing up. The
 /login  
 /login/gym  
 /login/admin  
-/signup  
-/signup/gym  
+/signup   
 
 Clicking on the rightmost button in the header (if the user is not authenticated) will redirect the user to the default login page. As the majority of the users will be regular users, the default login page is the login page for the accounts of the type "user"
-From that page, it is possible to navigate to the login page of all the other account types or the signing-up page for accounts of the type "user". Analogously, from all other log-in/sign-up pages, it is possible to navigate to log-in/sign-up pages of the accounts of other types and to the sign-up/log-in page of the account type, on which page you are currently on.
+From that page, it is possible to navigate to the login page of all the other account types or the signing-up page for accounts of the type "user".
 
-It is not possible to create an account of type 'admin' via a regular sign-up for security reasons
+It is not possible to create an account of type 'admin' or 'gym' via a regular sign-up for security reasons. Only admin accounts can create accounts of type 'gym' and 'admin'. Those accounts still require an interaction with a confirmation email in the same way as it happens for user accounts upon signing up
 
 Each sign-up and log-in form has a validation of the fields implemented, denoting the required fields and showing the corresponding errors (if any) above the respective fields or in the toaster.
 
-Initially, there are no dummy accounts in the system, which means that it is necessary to sign up in order to get access to the account functionalities of the respective account types. It is important to sign up with an email that you currently have access to as an email verification message is sent to that email, and logging in with the newly created account of any type is not possible without successfully verifying the email
+Initially, there are no dummy accounts of the type user in the system, which means that it is necessary to sign up in order to get access to the account functionalities of the respective account types. It is important to sign up with an email that you currently have access to as an email verification message is sent to that email, and logging in with the newly created account of any type is not possible without successfully verifying the email
 
-After successful submission of the sign-up form, each user is redirected to the log-in page of the respective account type. It is worth noting that it is not possible to log-in on the designated page of any other account type. For example, if a person gets registered on the sign-up page for gym accounts, it will not be possible to log in with those credentials on the user or admin log-in page
+After successful submission of the sign-up form, each user is redirected to the login page for the accounts of type "user". For other account types, as they can be created only by the accounts of type "admin" no redirection or logging out from the admin account-creator is happening
 
-After the user is successfully logged in, he/she gets access to the pages and functionalities specific to this type of account. All those pages are implemented and can be navigated to by clicking on the respective icons in the header or designated buttons on the pages. All the pages are interactable, but they are not yet connected to the backend and can only be seen as a moderately accurate representation of the actual functionality
+After the user is successfully logged in, he/she gets access to the pages and functionalities specific to this type of account. All those pages are implemented and can be navigated to by clicking on the respective icons in the header or designated buttons on the pages. 
 If the non-authenticated user tries to access the pages that are account-specific, this user is redirected to the default login page
 
 While the user is logged in, regardless of the account type, all the log-in and sign-up pages are not available - when trying to type the respective URLs in the address bar of the browser, the user will be redirected to the home page of the application
 
 In order to log out (only for authenticated users) it is necessary to press the rightmost button in the header
 
+## Account management
+
+Each account has a designated page for the management of the account. Navigating to the page is possible via typing the corresponding URL directly in the search bar or via pressing the account button in the menu
+![image](https://github.com/user-attachments/assets/7dcdf7eb-2367-40e3-983c-a0fb7eeb0e12)
+
+### Editing information
+
+On the account management page, it is possible to view information about the current account and request changing fields "First Name" and "Last Name". It is not possible to change the user's username or user's email address despite the fact that both of the fields are present in the form - the inputs are disabled and upon form submission, these input fields are ignored
+
+After the user of the account is done with changes, the "Save" button must be pressed in order to save the new information to the database. The result of the operation (either a success or an error message) will be shown to the user via a toaster
+![image](https://github.com/user-attachments/assets/47fb42a1-b870-4e63-b3f6-4910e0cc78f7)
+
+### Changing password
+Each user of each account can change his/her password upon request. To do so, the "Change password" should be pressed which will trigger a modal window appearing
+
+![image](https://github.com/user-attachments/assets/4ecac5d1-351c-4b86-9592-33f3db6be61c)
+
+In the modal window, the user of the account has to type in the current password in the topmost field for security reasons and type in the new password twice. The new password in both fields must match in order for the form to be successfully submitted.
+![image](https://github.com/user-attachments/assets/9f21dce4-9a04-4ec6-9d65-093523aa0ae4)
+
+Upon successful submission of the form, both passwords are sent to the backend where additional checks are performed. If the provided current password is not correct or the new password matches the current one, a corresponding error will be shown to the user via toaster
+![image](https://github.com/user-attachments/assets/b9816578-2cb3-44a6-ba82-4015e32d6441)
+![image](https://github.com/user-attachments/assets/e7740359-7474-4af0-8a99-b38f58f9c575)
+
+If all the checks are successfully passed, the password is changed both in the Firebase and in the local database and the user of the account is logged out and has to log in using the new password
+
+
 ## Map  
-Google map integration is implemented with the default location in Sydney to showcase that retrieving the current location of the user works correctly.
+Google Maps integration is implemented with the default location in Sydney to show that retrieving the current location of the user works correctly.
 
 In order to retrieve the current location, the blue button next to the search bar should be pressed, which will immediately show the retrieved position on the Google Map with a respective marker
 
