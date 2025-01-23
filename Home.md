@@ -152,13 +152,40 @@ After each successful request submission, each user is prohibited from making re
 
 ![image](https://github.com/user-attachments/assets/c69fa686-acf8-402f-adff-8c23d4ad9328)
 
-## Non-authorized users and authorized users of the 'gym' and 'admin' account types
+### Non-authorized users and authorized users of the 'gym' and 'admin' account types
 
 The results of the request are shown on the main page. Upon reloading the page, the standard main page is shown and it is no longer possible to access the calculated recommendations
 
-## Authorized users of the "user" account type
+### Authorized users of the "user" account type
 
 The request with all the preferences is stored in the database alongside the recommendations and it is possible to review these requests and recommendations later on the history page
+
+## User accounts
+
+The basic account type. Account-specific functionalities rating gyms, browsing through the history of recommendations, bookmarking gyms and notifications
+
+
+### Rating gyms
+![image](https://github.com/user-attachments/assets/20b31c45-53f0-4a72-9b56-00c039fa69a5)
+![image](https://github.com/user-attachments/assets/07c14f08-e5b4-4a55-a942-4510856f6beb)
+
+In order to rate the gyms it is necessary to select the location on the map by clicking on the respective place on the map or by clicking on the "Get your current location" button. This will trigger the retrieval of all the gyms in the city the selected location is placed in
+
+![image](https://github.com/user-attachments/assets/d56eec30-d389-4dbf-8eeb-71254d3fc48a)
+
+After that, the user should choose the respective gym on the map and click on the marker
+
+![image](https://github.com/user-attachments/assets/3a8badf2-4304-4d2c-8950-73e725a597cf)
+
+In the top part of the corresponding pop-up, the user should press the star sign which will trigger the modal window with the form for leaving the rating to appear
+
+![image](https://github.com/user-attachments/assets/7896efe7-9c77-400e-88c0-c61ef8ff9f22)
+![image](https://github.com/user-attachments/assets/55c74e7a-ef31-4dc0-acf2-63d1fc6f3cf7)
+
+The user will be able to leave both the congestion and regular rating in the same place by providing the integer rating (a number from 1 to 5) as a regular rating for the gym and selecting two options for the crowdedness and average waiting time at the gym that are the most aligned with the actual experience of the user
+
+![image](https://github.com/user-attachments/assets/ef05364c-ea8d-4c78-bd83-4d0b256a82a2)
+![image](https://github.com/user-attachments/assets/37f9ae60-02fd-45cd-ae4a-707ca8abbd8e)
 
 
 
