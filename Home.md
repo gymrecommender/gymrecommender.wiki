@@ -342,7 +342,7 @@ The pending requests are always shown on top. It is also possible to withdraw th
 ![image](https://github.com/user-attachments/assets/0113191a-fd22-4266-96c9-503ac288b563)
 ![image](https://github.com/user-attachments/assets/4302cd79-b943-4dcc-8563-94d60c7e91ac)
 
-## Managing gym
+### Managing gym
 The list of the gyms that are currently under the management of the gym account is present on the gyms page
 
 ![image](https://github.com/user-attachments/assets/7a923c76-449b-434b-9aa8-714234f3e3d4)
@@ -375,6 +375,14 @@ The working hours will be shown for all the days regardless of the presence or t
 ![image](https://github.com/user-attachments/assets/94518328-8050-4b5b-beee-433af84d0671)
 ![image](https://github.com/user-attachments/assets/fe1fbc5a-6d1d-422b-a919-295ede1466bc)
 
+For the detachment of the gym, it is necessary to press the "Remove from management" icon, which will trigger the confirmation window to appear
+
+![image](https://github.com/user-attachments/assets/c322b512-3345-43b6-978d-0dafded5efd3)
+![image](https://github.com/user-attachments/assets/51ac7067-eef8-436e-a829-f4d2b1aaaa40)
+
+Pressing cancel will abort the detachment procedure. Pressing okay will attempt to detach the gym from the gym account and upon success the card of the gym will disappear from the list of the gyms in the account and the user will no longer be able to change any data related to this gym. It is, however, possible to immediately request the ownership of the same gym, but the procedure in this case will be standard - an admin account would have to accept the request before the gym account can manage the gym again.
+
+![image](https://github.com/user-attachments/assets/92a49ac9-bdf2-43fe-8fdc-458e26bd5fb9)
 
 ### Links for access: 
 
