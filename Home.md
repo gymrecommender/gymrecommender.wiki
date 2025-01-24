@@ -138,15 +138,15 @@ The secondary rating is always available
 
 After the recommendation rating is calculated, the result is shown to the user
 
-![image](https://github.com/user-attachments/assets/bdb70f06-6ff0-4104-b5bb-d99868264ed3)
+![image](https://github.com/user-attachments/assets/c3329fc5-7bde-4e27-af66-39b1c2205b62)
 
 The start location is shown as a marker of a blue colour. The main recommendations are shown in orange and the secondary recommendations are shown in blue. Clicking on each card on the left will highlight the corresponding marker on the map and vice versa. When clicking on the marker, the list of cards is scrolled to the one associated with this marker
 
-![image](https://github.com/user-attachments/assets/95255a2e-a8f1-4c87-a746-0c1387483e22)
+![image](https://github.com/user-attachments/assets/8c69d3c2-7102-47e4-877b-7bf82a2e23fa)
 
 The cards of the gyms to the left contain the calculated ratings for each of the gyms, total price (membership + travelling price), travelling time, and the address of the gym. All of the ratings are calculated based on the selected preferences of the request
 
-![image](https://github.com/user-attachments/assets/5b97294f-d6b6-446c-839d-20873e15907b)
+![image](https://github.com/user-attachments/assets/c279f716-29e3-4087-b9a1-9bf11d18611a)
 
 It is also important to notice that there may be no recommendations to show for some parameters of the requests. For example, if there are no gyms that have congestion ratings set in the city of the selected location and the user chose any value other than 1 in the preferences for the congestion rating, no gyms in both main and secondary ratings will match the criteria of the request
 
