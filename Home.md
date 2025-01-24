@@ -146,7 +146,7 @@ The start location is shown as a marker of a blue colour. The main recommendatio
 
 The cards of the gyms to the left contain the calculated ratings for each of the gyms, total price (membership + travelling price), travelling time, and the address of the gym. All of the ratings are calculated based on the selected preferences of the request
 
-![image](https://github.com/user-attachments/assets/a57c8da4-3bad-4170-aab5-9d2096c745a9)
+![image](https://github.com/user-attachments/assets/5b97294f-d6b6-446c-839d-20873e15907b)
 
 It is also important to notice that there may be no recommendations to show for some parameters of the requests. For example, if there are no gyms that have congestion ratings set in the city of the selected location and the user chose any value other than 1 in the preferences for the congestion rating, no gyms in both main and secondary ratings will match the criteria of the request
 
