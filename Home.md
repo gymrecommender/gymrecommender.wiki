@@ -138,7 +138,7 @@ The secondary rating is always available
 
 After the recommendation rating is calculated, the result is shown to the user
 
-![image](https://github.com/user-attachments/assets/acf8ba53-e398-49c1-9f61-e41ca11bdf6f)
+![image](https://github.com/user-attachments/assets/dd69d9d0-045b-4ebb-bc3c-33bca7ecfcd3)
 
 The start location is shown as a marker of a blue colour. The main recommendations are shown in orange and the secondary recommendations are shown in blue. Clicking on each card on the left will highlight the corresponding marker on the map and vice versa. When clicking on the marker, the list of cards is scrolled to the one associated with this marker
 
