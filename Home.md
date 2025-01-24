@@ -336,7 +336,7 @@ It is also possible to see a list of all requests, both pending and accepted/rej
 ![image](https://github.com/user-attachments/assets/392f81aa-eef4-49de-9ace-48a4dc775d3f)
 ![image](https://github.com/user-attachments/assets/54419932-eb00-450e-943b-3df4f44df3b8)
 
-The pending requests are always shown on top. It is also possible to withdraw the pending requests by clicking on the "Cancel the ownership request" button next to the corresponding request. The withdrawal process is exactly the same as described a couple of paragraphs above
+It is also possible to withdraw the pending requests by clicking on the "Cancel the ownership request" button next to the corresponding request. The withdrawal process is exactly the same as described a couple of paragraphs above
 
 ![image](https://github.com/user-attachments/assets/4442d0b4-5beb-4b82-a83d-f46ec258a718)
 ![image](https://github.com/user-attachments/assets/0113191a-fd22-4266-96c9-503ac288b563)
