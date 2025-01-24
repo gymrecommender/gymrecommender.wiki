@@ -138,11 +138,11 @@ The secondary rating is always available
 
 After the recommendation rating is calculated, the result is shown to the user
 
-![image](https://github.com/user-attachments/assets/dd69d9d0-045b-4ebb-bc3c-33bca7ecfcd3)
+![image](https://github.com/user-attachments/assets/bdb70f06-6ff0-4104-b5bb-d99868264ed3)
 
 The start location is shown as a marker of a blue colour. The main recommendations are shown in orange and the secondary recommendations are shown in blue. Clicking on each card on the left will highlight the corresponding marker on the map and vice versa. When clicking on the marker, the list of cards is scrolled to the one associated with this marker
 
-![image](https://github.com/user-attachments/assets/9d329096-8fa7-4784-99d7-032f7f2b1ddc)
+![image](https://github.com/user-attachments/assets/95255a2e-a8f1-4c87-a746-0c1387483e22)
 
 The cards of the gyms to the left contain the calculated ratings for each of the gyms, total price (membership + travelling price), travelling time, and the address of the gym. All of the ratings are calculated based on the selected preferences of the request
 
