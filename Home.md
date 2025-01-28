@@ -11,6 +11,10 @@ Welcome to the Gym Finder wiki!
 ## App Deployment
 ### How to access Gym Finder?
 Navigating to https://gymrecommender.onrender.com/
+
+### Power Point presentation - link
+https://ferhr-my.sharepoint.com/:p:/g/personal/ms54783_fer_hr/EfjmOnGp0qJJlAN6r_UCAKcBxo_lUmZwACpw4G92dNoDUA?e=ygN56I
+
 ### Current version of app: info
 
 ## Authentication  
